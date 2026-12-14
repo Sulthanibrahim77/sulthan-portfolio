@@ -1,0 +1,98 @@
+
+.education-section {
+  min-height: 80vh;
+}
+
+.education-intro {
+  color: var(--muted);
+  margin: 15px 0 40px;
+  line-height: 1.8;
+}
+
+.education-card {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+  padding: 35px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+  transition: 0.3s;
+}
+
+.education-card:hover {
+  border-color: var(--accent);
+}
+
+.education-icon {
+  color: var(--cyan);
+}
+
+.education-tag {
+  color: var(--accent);
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.education-card h2 {
+  margin: 12px 0;
+  font-size: 22px;
+}
+
+.education-card p,
+.education-date {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.education-date {
+  display: inline-block;
+  margin-top: 12px;
+}
+
+.education-extra {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.education-small-card {
+  padding: 25px;
+  border-radius: 15px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: border-color 0.3s;
+}
+
+.education-small-card:hover {
+  border-color: var(--accent);
+}
+
+.education-small-card svg {
+  color: var(--cyan);
+  margin-bottom: 15px;
+}
+
+.education-small-card h3 {
+  margin-bottom: 10px;
+}
+
+.education-small-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+@media(max-width: 550px) {
+  .education-extra {
+    grid-template-columns: 1fr;
+  }
+
+  .education-card {
+    padding: 22px;
+    flex-direction: column;
+  }
+}
